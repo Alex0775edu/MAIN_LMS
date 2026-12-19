@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 // Start session for registration
 session_start();
 
@@ -8,17 +8,8 @@ $fullnameerr = $usernameerr = $emailerr = $phoneerr = $countryerr = $gendererr =
 $success_message = $error_message = '';
 $form_submitted = false;
 
-// Database connection
-$con = mysqli_connect(
-    "localhost",
-    "Aditya",
-    "Aditya@0775",
-    "dhurandhar_lms"
-);
-
-if(!$con){
-    die("Database Connection Failed : " . mysqli_connect_error());
-}
+// Database connection (credentials live in config.php, which is gitignored)
+require_once __DIR__ . '/connection.php';
 
 // Check if users table exists, if not create it
 $check_table = "SHOW TABLES LIKE 'users'";

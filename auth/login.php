@@ -1,11 +1,6 @@
 <?php
 session_start();
-$con = mysqli_connect(
-    "localhost",
-    "Aditya",
-    "Aditya@0775",
-    "dhurandhar_lms"
-);
+require_once __DIR__ . '/../connection.php';
 
 $message = '';
 $email = trim($_POST['email'] ?? '');
