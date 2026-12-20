@@ -79,7 +79,7 @@ $dashboard_link = $current_role === 'admin'
             <div class="announcement-inner">
                 <div class="announcement-links">
                     <a href="mailto:dhurandhar@gmail.com"><i class="fas fa-envelope"></i> dhurandhar@gmail.com</a>
-                    <a href="tel:+91 9023208267"><i class="fas fa-phone-alt"></i> +91 9023208267</a>
+                    <a href="https://skillsum.in" target="_blank" rel="noopener noreferrer"><i class="fas fa-globe"></i> skillsum.in</a>
                     <span><i class="fas fa-clock"></i> Mon - Fri 9:00 AM - 6:00 PM</span>
                 </div>
                 <div class="announcement-actions">

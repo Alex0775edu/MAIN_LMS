@@ -79,8 +79,8 @@
                                         <span>123 Learning Street, Tech Park<br>San Francisco, CA 94105</span>
                                     </div>
                                     <div class="contact-item">
-                                        <i class="fas fa-phone-alt"></i>
-                                        <span>+91 9023208267</span>
+                                        <i class="fas fa-globe"></i>
+                                        <span>skillsum.in</span>
                                     </div>
                                     <div class="contact-item">
                                         <i class="fas fa-envelope"></i>
